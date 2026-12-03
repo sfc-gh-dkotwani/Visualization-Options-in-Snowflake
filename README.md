@@ -51,4 +51,4 @@ Managed App Runtime compute bills while the app runs, so suspend it when not in 
 ## Cleanup
 Drop the apps, then `DROP DATABASE VISUALIZATION_DB; DROP WAREHOUSE VISUALIZATION_WH;` and drop the two demo roles.
 
-See `OWNERS_VS_CALLERS_RIGHTS.md` for how each app implements owner's vs caller's rights.
+
